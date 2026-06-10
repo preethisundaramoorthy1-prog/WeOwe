@@ -1,8 +1,22 @@
 :root{
-  --primary:#00C9C8;
-  --secondary:#1A6B6B;
+  --primary:#1A6B6B;
+  --secondary:#2E8B8B;
   --background:#E8F8F5;
   --card:#FFFFFF;
   --success:#2ED573;
   --danger:#FF4757;
+  --text:#2D3436;
+}
+
+body{
+  margin:0;
+  font-family:Poppins,sans-serif;
+  background:var(--background);
+}
+
+.card{
+  background:var(--card);
+  border-radius:20px;
+  padding:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
 }
